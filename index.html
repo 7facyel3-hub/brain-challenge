@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10152b">
+  <title>تحدّي العباقرة | Brain Challenge</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <header class="top">
+      <div class="logo">🧠</div>
+      <div><p class="eyebrow">BRAIN CHALLENGE</p><h1>تحدّي العباقرة</h1></div>
+      <div class="level" id="level">المستوى 1</div>
+    </header>
+
+    <section class="stats" aria-label="إحصائيات اللعبة">
+      <div><span>⭐ النقاط</span><strong id="score">0</strong></div>
+      <div><span>⏱️ الوقت</span><strong><b id="time">20</b>ث</strong></div>
+      <div><span>❓ السؤال</span><strong id="progress">1/8</strong></div>
+    </section>
+
+    <section class="game-card" id="game">
+      <div class="progress-track"><div id="progressBar"></div></div>
+      <p class="tag">اختبر ذكاءك</p>
+      <h2 id="question">استعد للتحدّي؟</h2>
+      <div class="answers" id="answers">
+        <button class="primary" id="startBtn">ابدأ اللعب 🚀</button>
+      </div>
+      <p class="feedback" id="feedback" aria-live="polite"></p>
+    </section>
+
+    <footer>فكّر مليح… كل ثانية تفرق! 💡</footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
